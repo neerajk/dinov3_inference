@@ -10,14 +10,12 @@ dependencies:
     - ftfy # needed for dino.txt
     - iopath
     - omegaconf
-    - pandas 
-    - regex # needed for dino.txt
     - pandas
+    - regex # needed for dino.txt
     - scikit-learn
-    - scikit-learn-intelex
     - submitit
     - termcolor
-    - torch 
-    - torchvision 
+    - torch
+    - torchvision
     - torchmetrics
     

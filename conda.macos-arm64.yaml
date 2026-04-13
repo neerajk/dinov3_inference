@@ -1,0 +1,19 @@
+name: dinov3
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - omegaconf
+  - pip
+  - pip:
+    - ftfy  # needed for dino.txt
+    - iopath
+    - pandas
+    - regex  # needed for dino.txt
+    - scikit-learn
+    - submitit
+    - termcolor
+    - torch
+    - torchvision
+    - torchmetrics
