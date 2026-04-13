@@ -1,0 +1,20 @@
+{
+  "repo_dir": "/Users/neerajkaroshi/Desktop/Projects/dinov3",
+  "model": "dinov3_vitl16",
+  "weights": "/absolute/path/to/dinov3_vitl16_weights.pth",
+  "r_band": "/absolute/path/to/B04.tif",
+  "g_band": "/absolute/path/to/B03.tif",
+  "b_band": "/absolute/path/to/B02.tif",
+  "profile": "sat",
+  "band_scale": "sentinel",
+  "tiled_scene": true,
+  "tile_size": 512,
+  "tile_stride": 512,
+  "mosaic_dims": "0,1,2",
+  "mosaic_filename": "embedding_mosaic.tif",
+  "pooling": "cls",
+  "batch_size": 16,
+  "num_workers": 4,
+  "device": "auto",
+  "output_dir": "outputs/inference_scene_tiled"
+}
